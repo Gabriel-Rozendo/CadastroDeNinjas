@@ -12,7 +12,7 @@ public class NinjaController {
 
     // Get - É uma requisição de leitura / consulta -> /boasvindas/mensagem é a rota em si
     // localhost:8080/boasvindas/mensagem
-    @GetMapping("/boasVindas/mensagem")
+    @GetMapping("/boasvindas")
     public String boasVindas() {
         // Isso aparece no navegador - porta 8080 ->
         return "Essa é a minha primeira mensagem nessa rota";
