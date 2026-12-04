@@ -19,12 +19,19 @@ public class NinjaModel {
     @Id
     // Estratégia para gerar o Id, essa é sequencial
     @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "id")
     private Long id;
 
+    @Column(name = "nome")
     private String nome;
 
     @Column(unique = true)
     private String email;
+
+    @Column(name = "imagem_url")
+    private String imgUrl;
+
+    @Column(name = "idade")
     private int idade;
 
     // @ManyToOne - Um ninja tem uma unica missao
