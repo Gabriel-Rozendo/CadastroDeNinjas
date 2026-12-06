@@ -37,9 +37,10 @@ public class NinjaController {
     }
 
     // Mostrar ninja por id (READ)
-    @GetMapping("/todosID")
-    public String mostrarTodosOsNinjasPorId() {
-        return "Mostrar ninja por id";
+    //localhost:8080/ninjas/listar/{id}
+    @GetMapping("/listar/{id}")
+    public NinjaModel listarNinjasPorId(@PathVariable Long id) {
+        return ninjaService.listarNinjasPorId(id);
     }
 
     // Alterar dados dos ninjas (UPDATE)
